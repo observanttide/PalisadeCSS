@@ -1,0 +1,1012 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+font-family: "Cormorant Garamond", serif;
+
+/* # a6c8e3 - light gray - rgb(166,200,227,1)
+# 2a3a49 - light blue - rgb(42,58,73,1) 
+# 1a242d - dark teal - rgb(26,36,45,1)
+# 1d2d3b - light green - rgb(29,45,59,1)
+# 2b4257 - dark green - rgb(43,66,87,1)
+# */
+
+hr {
+display:none;
+}
+
+div.center.b {
+	color: #a6c8e3 !important;
+}
+
+span.style {
+    color: #a6c8e3 !important;
+}
+
+/*BACKGROUND*/
+
+body {
+	background: url('https://images.pexels.com/photos/32795440/pexels-photo-32795440.jpeg?_gl=1*stgi2v*_ga*NDA1NzEwMDk0LjE3OTYzMjUwOTk.*_ga_8JE65Q40S6*czE3OTY2ODc4MTEkbzQkZzEkdDE3OTY2ODc4MjgkajQzJGwwJGgw') center center fixed;
+	position: relative;
+	background-repeat: no-repeat;
+	background-size: cover !important;
+	font-family: 'Cormorant Garamond';
+	color: #a6c8e3
+}
+
+/* MAIN PANEL */
+
+/* RIGHT SIDE */
+.container.main {
+	background: rgb(43,66,87,.9);
+	border: none;
+	border-radius: 0px
+}
+
+/* LEFT SIDE */
+.col-md-9 {
+	background: none;
+	background-size: cover !important; 
+	background-repeat: no-repeat;
+        border-right: none
+}
+
+/*LOGO. 192x120px.*/
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+	content: url('https://i.ibb.co/r2ZFM3kG/Untitled1313-2026-12-09-06-27-20261215144045.png');
+	display: block;
+	margin-left: auto;
+	width: 120px;
+	height: px;}
+
+/*TOPBAR ("welcome back")*/
+
+.topbar {
+	background: rgb(10,17,22,1);
+	border: none;
+	border-top: none;
+	color: #39b98a;
+}
+
+/* NAVBAR (Den/Crossroads/Etc.) */
+
+.navbar {
+	background: rgb(26,36,45,1);
+	border-bottom: none;
+	color: #1d2d3b;
+	border-radius: 0px
+}
+
+/* NAVBAR BUTTON TEXT COLOR */
+
+.navbar li a {
+	color: #a6c8e3 !important
+}
+
+/* NAVBAR BUTTON HOVER */
+
+.navbar li a:hover {
+	background: #1b2e2d!important;
+	border-bottom: none;
+	color: #2a3a49 !important;
+	border-radius: 0px
+}
+
+/* BREADCRUMB (Home / Den) */
+
+.breadcrumb {
+	background: #1b2e2d !important;
+        border: none;
+	border-radius: 0px
+}
+
+/* BREADCRUMB TEXT */
+
+.breadcrumb .active {
+	color: #2a3a49
+}
+
+/* BUTTONS */
+
+input[type="button"] {
+        background: #1b2e2d !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #a6c8e3 !important; 
+	text-shadow: none !important;
+}
+
+input[type="button"]:hover {
+        background: rgb(26,36,45,1) !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #a6c8e3 !important; 
+	text-shadow: none !important;
+}
+
+input[type="submit"] {
+background: rgb(26,36,45,1) !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #a6c8e3 !important;
+	text-shadow: none !important;
+}
+
+input[type="submit"]:hover {
+background: rgb(43,66,87,1) !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #a6c8e3 !important;
+	text-shadow: none !important;
+}
+
+/* BOOKMARK BUTTON */
+
+input.floatright {
+	background: #1a242d  !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #39b98a !important;
+  text-shadow: none !important;
+}
+
+input.floatright:hover {
+	background: #1d2d3b !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #39b98a !important;    
+}
+
+/* SWITCH ACCOUNT BUTTON */
+
+button.button {
+	background: #1a242d;
+        border: none !important;
+	border-radius: 0px;
+  text-shadow: none !important;
+	color: #39b98a !important
+}
+
+button.button:hover{
+	background: #1b2e2d;
+        border: none !important;
+	border-radius: 0px;
+        text-shadow: none !important;
+	color: #39b98a !important
+}
+
+/* ALERTS (ie. "Your lionesses have returned from hunting!") */
+
+.alert,
+.alert-warning {
+	background: rgb(16, 83, 110,.7) !important;
+	border: none;
+	color: #8ea36f;
+	border-radius: 0px !important
+}
+
+.alert-danger {
+	background: rgb(17, 145, 138,.7) !important;
+	border: none;
+	color: #99b079;
+	border-radius: 0px !important
+}
+
+/* BIGGEST HEADER ("___"'s DEN) */
+
+h1 {
+	color: #39b98a;
+	font-size: 30px;
+	text-align: center;
+        font-family: 'Cormorant Garamond';
+}
+
+
+/* MEDIUM HEADER */
+
+h2 {
+	color: #39b98a;
+	font-size: 12px;
+	text-align: center
+}
+
+
+/* SMALL HEADER */
+
+h3 {
+	color: #8ea36f !important;
+	font-size: 14px !important
+}
+
+/* COMMENT BOX */
+
+div#commentBox, div#makeComment, div#commentErrors {
+        border: none !important;
+        border-radius: 0px !important;
+        text-align: center;}
+
+#commentBox {
+	background: rgb(27, 46, 45,.7) !important;
+	border: none !important;
+}
+
+.comment:nth-child(even) {
+	background: rgb(26,36,45,1) !important;
+	color: #a6c8e3 !important
+}
+
+.comment:nth-child(odd) {
+	background: rgb(26,36,45,.5)  !important;
+	color: #a6c8e3 !important;
+}
+
+/* BY ____ ON ____ */
+small.text-muted{
+	color: #39b98a !important
+}
+
+/* TEXT COLOR */
+div.commentText {
+	background: none !important;
+	color: #a6c8e3
+}
+
+/* WRITING BOX */
+input#comment {
+	background: rgb(27, 46, 45,.6)!important;
+	color: #8ea36f !important;
+border: none !important;
+}
+
+/* X BUTTON */
+input[type="button"].bad {
+	background: #1b2e2d !important;
+	border-radius: px !important;
+color: #a6c8e3 !important;
+text-shadow: none !important}
+
+input[type="button"].bad:hover {
+	background: rgb(27, 46, 45,.7) !important;
+	border-radius: px !important;
+color: #a6c8e3 !important;
+text-shadow: none !important}
+
+/* POST BUTTON */
+
+input[type="submit"].postComment:hover {
+	background: rgb(27, 46, 45,1)  !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #39b98a !important;
+text-shadow: none !important
+}
+
+/* RIGHT SIDE PANEL HEADER */
+
+.sidebar h3 {
+	color: #39b98af !important;
+        font-size: 16px !important;
+        font-family: 'Cormorant Garamond';
+}
+
+/* RIGHT SIDE PANELS */
+.panel {
+	background: rgb(27, 46, 45,1) !important;
+	box-shadow: none !important;
+	border: none !important;
+	color: #a6c8e3 !important;
+	border-radius: 0px
+}
+
+/* ENERGY BAR BACKGROUND */
+.progress {
+	background: #1a242d;
+	color: #a6c8e3 !important;
+	border-radius: px !important
+}
+
+/* ENERGY BAR COLOR */
+.progress-bar {
+	background: #1d2d3b;
+	color: #a6c8e3 !important;
+	border-radius: 0px !important
+}
+
+/* ENERGY BAR COLOR */
+.progress-bar-warning {
+        background: #1d2d3b !important;
+}
+
+/* HUNGER BAR COLOR */
+.progress-bar-danger {
+        background: #1d2d3b !important;
+}
+
+/* EXP BAR COLOR */
+.progress-bar-success {
+        background: #1d2d3b !important;
+}
+
+/* ENERGY BAR TEXT */
+.progress div {
+	color: #a6c8e3 !important;
+}
+
+/* CHAT */
+
+.s-chat-message:nth-child(even) {
+	background: rgb(27, 46, 45,.7) !important;
+        color: #a6c8e3 !important;
+	border: none !important;
+}
+
+.s-chat-message:nth-child(odd) {
+	background: rgb(27, 46, 45,.5) !important;
+        color: #a6c8e3 !important;
+	border: none !important;
+}
+
+/* TIMESTAMPS */
+.s-chat-message_timestamp {
+	color: #8ea36f !important;
+}
+
+div#chatMessageContainer {
+	border: none !important;
+}
+
+/* PINNED MESSAGE */
+.s-chat-message__pinned {
+	background: rgb(27, 46, 45,.7) !important;
+        color: #8ea36f !important;
+	border: none !important;
+}
+
+/* MOD MESSAGE */
+#fra_chatContainer .modMessage, .s-chat-message__mod {
+        background: rgb(27, 46, 45,.7) !important;
+        color: #8ea36f;
+}
+
+/* PING */
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+	background: rgb(27, 46, 45,.7) !important;
+	color: #8ea36f;
+}
+
+/* CHANNEL BUTTON */
+button#label_currentChannel /* Channel Button ie. Main, Sales */ {
+	background: rgb(27, 46, 45,1) !important;
+        color: #a6c8e3 !important;
+	border: none !important;
+}
+
+/* ROAR BUTTON */
+input[type="button"]:hover {
+background: rgb(27, 46, 45,1)  !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #8ea36f !important;
+text-align: center !important;
+text-shadow: none! important}
+
+/* LION INFO TABLE (Level, Stats, Territory Count, Etc.) */
+
+/* LION IMAGE */
+
+#lion_image {
+	border-radius: 12px !important;
+	overflow: hidden;
+	margin-top: 19px;
+	margin-left: 6px;
+        /*content: url('LINK')!important;*/
+ 
+}
+
+#lion_image>div>img:first-child {
+content: url('https://static.lioden.com/images/dynamic/backgrounds/ForestThicket_WetDay.png')!important;
+transform: scaleX(-1)!important;
+width: 640px!important;
+height: 500px!important; }
+
+/* PANEL BACKGROUND COLOR */
+
+.table {
+	background: rgb(27, 46, 45,.75);
+	border: none !important;
+	border-collapse: separate;
+	border-radius: 0px
+}
+
+
+/* HEADERS COLOR (King Name + Title, "There are _ lions with mutations in _'s pride.") */
+
+.top,
+.bottom,
+th {
+	background: rgb(27, 46, 45,1) !important;
+	color: #39b98a !important;
+	border-radius: 0px
+}
+
+td.bottom a {
+        text-decoration: none !important
+}
+
+/* Color behind "Level, Stats, Branch, Territory" etc. */
+
+.inner-table .left {
+	background: rgb(26,36,45,.7) !important;
+        color: #a6c8e3;
+	border-radius: 0px
+}
+
+
+/* Color behind the number of all of the things above */
+
+.inner-table .right {
+	background: rgb(26,36,45,.4);
+	color:  #8ea36f;
+	border-radius: 0px !important
+}
+
+td.right {
+	border-radius: 0px !important
+}
+
+/* IGNORE */
+.right_odd {
+	background: none !important
+}
+
+/*CAVE/MOUND IMAGES. CHANGE 12345 to USER ID! 260x60px*/
+
+/* CAVE BACKGROUND */
+
+.cave-grid,
+.mound-grid {
+	background: rgb(27, 46, 45,.75);
+	border: none !important;
+	border-radius: 0px !important
+}
+
+/* PREGGO LIONS */
+.cave-grid>img {
+content: url('https://i.ibb.co/XrG10fqR/Untitled1316-20261215150349.png')!important;
+}
+
+
+/* MOUNDS. 130x80px. */
+
+/* UNCREATED MOUND */
+.mound-grid img {
+	content: url('https://static.lioden.com/images/beetles/lamprimaaurata/male/left/silver.png');
+	margin-bottom: 5px;
+}
+
+a[href="unsorted-beetles.php?id=380392"]>.mound-grid>img {
+	content: url('https://static.lioden.com/images/beetles/lamprimaaurata/male/left/silver.png')!important;
+}
+
+/* FEED ALL, PLAY ALL */
+
+.feature {
+	background: rgb(27, 46, 45,.75) !important;
+	color: #a6c8e3 !important;
+	border: none !important;
+	border-radius: 0px !important
+}
+
+/* "King Dynasty, Pride Dynasty, Achievements, Showcase" Panels */
+
+.feature,
+div.left {
+	background: rgb(27, 46, 45,.75);
+	border: none;
+	border-radius: 0px !important
+}
+
+/* Block of color behind "Territory Description, Player Name, Avatar URL" etc. */
+
+.table .left {
+	background: rgb(27, 46, 45,.7);
+        border-radius: 0px
+}
+
+/* Color behind the content of the elements listed above */
+
+input,
+select,
+textarea {
+	background: rgb(27, 46, 45,.5) !important;
+	border: none !important;
+	border-radius: 0px !important;
+	color: #a6c8e3 !important;
+	box-shadow: none !important;
+	text-shadow: none !important
+}
+
+/* TERRITORY DESCRIPTION */
+
+textarea {
+	background: #2b4257 !important;
+	color: #a6c8e3 !important;
+	border: none !important;
+	font-family: 'Arvo' !important;
+	text-align: center !important;
+}
+
+textarea:focus {
+	background: #2b4257 !important;
+	color: #a6c8e3 !important;
+	border: none !important;
+	font-family: 'Arvo' !important;
+	text-align: center !important;}
+
+/* PASSWORD */
+
+input[type="password"] {
+	background: #2b4257 !important;
+	color: #a6c8e3 !important;
+	border: none  !important;
+	text-align: center !important;
+}
+
+input[type="password"]:focus {
+	background: #2b4257 !important;
+	color: #a6c8e3 !important;
+	border: none !important;
+	text-align: center !important;
+}
+
+
+/* ACCOUNT OPTIONS PANELS  (Friend Requests Toggles, etc.) */
+
+.item-header {
+	background: rgb(26,36,45,1) !important;
+	color: #1b2e2d  !important;
+	border-radius: 0px !important;
+}
+
+.item {
+	background: rgb(26,36,45,.5) !important;
+	border: none !important;
+	border-radius: 0px !important
+}
+
+/* Next to Player/Avatar/Email */
+input[type="text"] {
+	background: #2b4257 !important;
+	color: #a6c8e3 !important;
+	border-radius: 5px;
+	border: none !important;
+	text-align: center !important;
+}
+
+input[type="text"]:focus {
+	background: #2b4257 !important;
+	color: #a6c8e3 !important;
+	border: none !important;
+	text-align: center !important;
+}
+
+/* ACCOUNT OPTIONS ON/OFF TOGGLE SWITCH */
+
+div.slider.round /* Background */ {
+	background: #a6c8e3 !important
+}
+
+div.slider.round::before /* Circle Part */ {
+	background: #2b4257 !important
+}
+
+/* DROPDOWN MENU */
+
+select {
+	background: #1d2d3b !important;
+	color: #a6c8e3 !important;
+	border: none !important;
+	font-family: 'Arvo';
+	text-align: center !important;}
+  
+select:focus {
+	background: #1d2d3b !important;
+	color: #a6c8e3 !important;
+	border: none !important;
+	text-align: center !important;
+}
+
+/* Copyright, Terms of Service, CoC, etc. */
+
+div.container.footer.center.white.visible-lg.visible-md.visible-sm, div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
+        color: #a6c8e3 !important;
+        text-shadow: none !important
+}
+
+/* LINK COLOR */
+
+a:link,
+a:visited {
+	color: #1d2d3b !important
+}
+
+a:hover {
+	color: #2a3a49 !important
+}
+
+/* Scrollbar Edits */
+::-webkit-scrollbar {
+	width: 5px;
+}
+
+::-webkit-scrollbar-track {
+	background: #2b4257;
+}
+
+::-webkit-scrollbar-thumb {
+	background: #1d2d3b;
+	border-radius: px;
+}
+
+/* BOXES */
+.boxContainer{
+display: flex;
+justify-content: space-between;
+}
+
+.BoxDuo {
+	background: rgb(27, 46, 45,.7);
+	height: 150px;
+	padding: 0px;
+	display: flex;
+	justify-content: center
+}
+
+.BoxDuoLeft {
+	float: left;
+	background: rgb(27, 46, 45,.7);
+	color: #a6c8e3;
+	padding: 15px;
+	border: none;
+	float: left;
+	height: 150px;
+	width: 385px;
+	overflow: hidden;
+	margin: 10px;
+	margin-bottom: 35px;
+}
+
+.BoxDuoLeft:hover {
+	overflow-y: auto;
+}
+
+.BoxDuoRight {
+	float: left;
+	background: rgb(27, 46, 45,.7);
+	color: #a6c8e3;
+	padding: 15px;
+	border: none;
+	float: left;
+	height: 150px;
+	width: 385px;
+	overflow: hidden;
+	margin: 10px;
+	margin-bottom: 35px;
+}
+
+.BoxDuoRight:hover {
+	overflow-y: auto;
+}
+
+.BoxDuoUneven {
+	background: none);
+	height: 150px;
+	padding: 0px;
+	display: flex;
+	justify-content: center
+}
+
+.BoxDuoLeftUneven {
+	float: left;
+	background: rgb(27, 46, 45,.7);
+	color: #a6c8e3;
+	padding: 15px;
+	border: none;
+	float: left;
+	height: 150px;
+	width: 520px;
+	overflow: hidden;
+	margin: 10px;
+	margin-bottom: 35px;
+}
+
+.BoxDuoLeftUneven:hover {
+	overflow-y: auto;
+}
+
+.BoxDuoRightUneven {
+	float: left;
+	background: rgb(27, 46, 45,.7);
+	color: #a6c8e3;
+	padding: 15px;
+	border: none;
+	float: left;
+	height: 150px;
+	width: 250px;
+	overflow: hidden;
+	margin: 10px;
+	margin-bottom: 35px;
+}
+
+.BoxDuoRightUneven:hover {
+	overflow-y: auto;
+}
+
+.BoxCover {
+	background: rgb(27, 46, 45,.7);
+	color: #a6c8e3;
+	padding-bottom: 20px;
+	border: none;
+	margin: 10px;
+	height: auto;
+	width: 790px;
+	overflow: hidden;
+margin-bottom: 35px;
+}
+
+.BoxCover:hover {
+	overflow-y: auto;
+}
+
+.topbar a:link, .topbar a:visited {
+    color: #8EA36F  !important;
+}
+
+.topbar a:hover{
+    color: #77837F !important;
+}
+
+.breadcrumb:after { 
+content:'CSS by grassman (#243884) ★';
+right: 110px;
+position: absolute;
+color: #1d2d3b;
+font-size: auto !important;
+}
+
+
+#pageSidebar > p > a {
+    display:none;
+}
+
+#context-chatMenu {
+background: transparent !important;
+border: none !important;
+box-shadow: none !important;
+}
+
+#chatMessagePinned.s-chat-message__pinned {
+    border-bottom-color: transparent !important;
+}
+
+#chatMessagePinned.s-chat-message__pinned .s-chat-message_content {
+    min-height: 0px;
+    margin-top: 3px !important;
+    text-indent: 0px !important;
+}
+
+/* chatbox */
+
+.s-chat-sidebar #label_currentChannel {
+	border-radius: 4px !important;
+	box-shadow: none !important;
+	text-shadow: none !important;
+	text-transform: none !important;
+}
+
+div#fraChatChannelMenu.chatMenu-container {
+	box-shadow: none !important;
+}
+
+.s-chat-message:nth-child(even) {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+}
+
+.s-chat-message:nth-child(odd) {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+}
+
+.s-chat-message_content {
+    display: block !important;
+    padding-left: 8px !important;
+    padding-right: 5px !important;
+}
+
+.s-chat-message_timestamp {
+	padding-left:8px;
+}
+/* player table cosmetics */
+#player.table hr {
+	visibility: hidden !important;
+	display: none !important; 
+}
+
+#player.table div.xlarge { 
+	margin-top: 20px !important; 
+}
+
+p.center.xlarge {
+	margin-top:10px !important
+}
+
+#player.table .text-muted {
+	visibility: hidden;
+	position: relative;
+}
+
+#player.table .text-muted::after {
+	content: none !important;
+	visibility: hidden;
+}
+
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(1) {
+	font-size:0px;
+}   
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(1)::after {
+	content:'Message';
+	font-size:16px;
+    position:relative;
+    top:5px;
+    left:3px;
+}
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(3) {
+	font-size:0px;
+}   
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(3)::after {
+	content:'Send Gift';
+	font-size:16px;
+    position:relative;
+    top:5px;
+    left:3px;
+}
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(5) {
+	font-size:0px;
+}
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(5)::after {
+	content:'Create Trade';
+	font-size:16px;
+    position:relative;
+    top:5px;
+    left:3px;
+}
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(1) {
+	font-size:0px;
+}
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(1)::after {
+	content:'View Wishlist';
+	font-size:16px;
+    position:relative;
+    top:5px;
+    left:3px;
+} 
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(3) {
+	font-size:0px;
+}
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(3)::after {
+	content:'View Trades';
+	font-size:16px;
+    position:relative;
+    top:5px;
+    left:3px;
+}
+#player > tbody > tr:nth-child(3) > td:nth-child(1) > a {
+	font-size:0px;
+}
+#player > tbody > tr:nth-child(3) > td:nth-child(1) > a::after {
+	content:'Block Member';
+	font-size:14px;
+    position:relative;
+    top:5px;
+    left:3px;
+} 
+#player > tbody > tr:nth-child(3) > td:nth-child(2) > a {
+	font-size:0px;
+}
+#player > tbody > tr:nth-child(3) > td:nth-child(2) > a::after {
+	content:'Friend Request';
+	font-size:14px;
+    position:relative;
+    top:5px;
+    left:3px;
+}
+
+/* player icons */
+img[src$="//static.lioden.com/images/layout/icon_den_message.png"]{
+    display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_gift.png"]{
+    display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_trade.png"]{
+    display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_wishlist.png"]{
+    display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_viewtrade.png"]{
+    display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_block.png"]{
+   display: none;
+}
+
+img[src$="//static.lioden.com/images/layout/icon_den_friend.png"]{
+ display: none;
+}
+
+/* showcase */
+.dynastylist {
+	width: 20%;
+}
+
+@media only screen and (min-width: 601px) {
+    .dynastylist h3 {
+        font-size: 15px !important;
+    }
+}
+
+img[src$="den_ancestors.png"] {
+	content: url('https://static.lioden.com/images/items/Decoration/blizzard.png');
+	width: 100% !important;
+	max-width: 80px !important;
+} 
+
+img[src$="ancestorsfem.png"] {
+	content: url('https://static.lioden.com/images/items/Decoration/blizzard.png');
+	width: 100% !important;
+	max-width: 80px !important;
+}
+
+img[src$="den_achievements.png"] {
+	content: url('https://static.lioden.com/images/items/Decoration/blizzard.png');
+	width: 100% !important;
+	max-width: 80px !important;
+}
+
+img[src$="den_showcase.png"] {
+	content: url('https://static.lioden.com/images/items/Decoration/blizzard.png');
+	width: 100% !important;
+	max-width: 80px !important;
+}
+
+img[src$="den_beetlebook.png"] {
+	content: url('https://static.lioden.com/images/items/Decoration/blizzard.png');
+	width: 100% !important; 
+	max-width: 80px !important;
+}
+
+.col-xs-10{
+    color: #1A2F2D !important;
+    text-shadow: none !important
+}
+
+/* social media icons */
+img[src$="iconFB.png"] {
+	content: url('https://static.lioden.com/images/items/Other/shinystones.png');
+	width: 30% !important;
+}
+
+img[src$="iconTwit.png"] {
+	content: url('https://static.lioden.com/images/items/Other/ammonitefossil.png');
+	width: 30% !important;
+}
+
+img[src$="iconInsta.png"] {
+	content: url('https://static.lioden.com/images/items/Other/gemhematite.png');
+	width: 30% !important;
+}
