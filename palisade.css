@@ -23,7 +23,7 @@ span.style {
 /*BACKGROUND*/
 
 body {
-	background: url('https://images.pexels.com/photos/32795440/pexels-photo-32795440.jpeg?_gl=1*stgi2v*_ga*NDA1NzEwMDk0LjE3OTYzMjUwOTk.*_ga_8JE65Q40S6*czE3OTY2ODc4MTEkbzQkZzEkdDE3OTY2ODc4MjgkajQzJGwwJGgw') center center fixed;
+	background: url('https://i.ibb.co/HDC5pQPd/360-F-1143102416-mttp-DShrj-DWZR1-PKxc-Vd4g22yswh4hob.jpg') center center fixed;
 	position: relative;
 	background-repeat: no-repeat;
 	background-size: cover !important;
@@ -193,7 +193,7 @@ button.button:hover{
 /* BIGGEST HEADER ("___"'s DEN) */
 
 h1 {
-	color: #39b98a;
+	color: #789dbd;
 	font-size: 30px;
 	text-align: center;
         font-family: 'Cormorant Garamond';
@@ -203,7 +203,7 @@ h1 {
 /* MEDIUM HEADER */
 
 h2 {
-	color: #39b98a;
+	color: #789dbd;
 	font-size: 12px;
 	text-align: center
 }
@@ -240,7 +240,7 @@ div#commentBox, div#makeComment, div#commentErrors {
 
 /* BY ____ ON ____ */
 small.text-muted{
-	color: #39b98a !important
+	color: #5a7790 !important
 }
 
 /* TEXT COLOR */
@@ -625,11 +625,11 @@ div.container.footer.center.white.visible-lg.visible-md.visible-sm, div.containe
 
 a:link,
 a:visited {
-	color: #1d2d3b !important
+	color: #5a7790 !important
 }
 
 a:hover {
-	color: #2a3a49 !important
+	color: #3a6588 !important
 }
 
 /* Scrollbar Edits */
