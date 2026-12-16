@@ -246,13 +246,13 @@ small.text-muted{
 /* TEXT COLOR */
 div.commentText {
 	background: none !important;
-	color: #a6c8e3
+	color: #789dbd
 }
 
 /* WRITING BOX */
 input#comment {
 	background: rgb(27, 46, 45,.6)!important;
-	color: #8ea36f !important;
+	color: #789dbd !important;
 border: none !important;
 }
 
@@ -275,14 +275,14 @@ input[type="submit"].postComment:hover {
 	background: rgb(27, 46, 45,1)  !important;
         border: none !important;
 	border-radius: 0px;
-	color: #39b98a !important;
+	color: #789dbd !important;
 text-shadow: none !important
 }
 
 /* RIGHT SIDE PANEL HEADER */
 
 .sidebar h3 {
-	color: #39b98af !important;
+	color: #789dbd !important;
         font-size: 16px !important;
         font-family: 'Cormorant Garamond';
 }
@@ -327,7 +327,7 @@ text-shadow: none !important
 
 /* ENERGY BAR TEXT */
 .progress div {
-	color: #a6c8e3 !important;
+	color: #789dbd !important;
 }
 
 /* CHAT */
@@ -346,7 +346,7 @@ text-shadow: none !important
 
 /* TIMESTAMPS */
 .s-chat-message_timestamp {
-	color: #8ea36f !important;
+	color: #789dbd !important;
 }
 
 div#chatMessageContainer {
@@ -356,20 +356,20 @@ div#chatMessageContainer {
 /* PINNED MESSAGE */
 .s-chat-message__pinned {
 	background: rgb(27, 46, 45,.7) !important;
-        color: #8ea36f !important;
+        color: #789dbd !important;
 	border: none !important;
 }
 
 /* MOD MESSAGE */
 #fra_chatContainer .modMessage, .s-chat-message__mod {
         background: rgb(27, 46, 45,.7) !important;
-        color: #8ea36f;
+        color: #a6c8e3;
 }
 
 /* PING */
 #chatMessageList[data-pings="enabled"] .s-chat-message_mention {
 	background: rgb(27, 46, 45,.7) !important;
-	color: #8ea36f;
+	color: #789dbd;
 }
 
 /* CHANNEL BUTTON */
@@ -384,7 +384,7 @@ input[type="button"]:hover {
 background: rgb(27, 46, 45,1)  !important;
         border: none !important;
 	border-radius: 0px;
-	color: #8ea36f !important;
+	color: #939b93 !important;
 text-align: center !important;
 text-shadow: none! important}
 
