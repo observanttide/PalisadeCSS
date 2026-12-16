@@ -63,7 +63,7 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 	background: rgb(10,17,22,1);
 	border: none;
 	border-top: none;
-	color: #39b98a;
+	color: #5a7790;
 }
 
 /* NAVBAR (Den/Crossroads/Etc.) */
@@ -93,7 +93,7 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 /* BREADCRUMB (Home / Den) */
 
 .breadcrumb {
-	background: #1b2e2d !important;
+	background: #1a242d !important;
         border: none;
 	border-radius: 0px
 }
@@ -179,14 +179,14 @@ button.button:hover{
 .alert-warning {
 	background: rgb(16, 83, 110,.7) !important;
 	border: none;
-	color: #8ea36f;
+	color: #a6c8e3;
 	border-radius: 0px !important
 }
 
 .alert-danger {
 	background: rgb(17, 145, 138,.7) !important;
 	border: none;
-	color: #99b079;
+	color: #a6c8e3;
 	border-radius: 0px !important
 }
 
@@ -212,7 +212,7 @@ h2 {
 /* SMALL HEADER */
 
 h3 {
-	color: #8ea36f !important;
+	color: #015867 !important;
 	font-size: 14px !important
 }
 
@@ -292,14 +292,14 @@ text-shadow: none !important
 	background: rgb(27, 46, 45,1) !important;
 	box-shadow: none !important;
 	border: none !important;
-	color: #a6c8e3 !important;
+	color:#1a242d !important;
 	border-radius: 0px
 }
 
 /* ENERGY BAR BACKGROUND */
 .progress {
 	background: #1a242d;
-	color: #a6c8e3 !important;
+	color:#1a242d !important;
 	border-radius: px !important
 }
 
@@ -422,7 +422,7 @@ height: 500px!important; }
 .top,
 .bottom,
 th {
-	background: rgb(27, 46, 45,1) !important;
+	background: rgb(26, 36, 45,1) !important;
 	color: #39b98a !important;
 	border-radius: 0px
 }
@@ -463,7 +463,7 @@ td.right {
 
 .cave-grid,
 .mound-grid {
-	background: rgb(27, 46, 45,.75);
+	background: rgb(26, 36, 45,.75);
 	border: none !important;
 	border-radius: 0px !important
 }
@@ -489,7 +489,7 @@ a[href="unsorted-beetles.php?id=380392"]>.mound-grid>img {
 /* FEED ALL, PLAY ALL */
 
 .feature {
-	background: rgb(27, 46, 45,.75) !important;
+	background: rgb(26, 36, 45,.75) !important;
 	color: #a6c8e3 !important;
 	border: none !important;
 	border-radius: 0px !important
@@ -499,7 +499,7 @@ a[href="unsorted-beetles.php?id=380392"]>.mound-grid>img {
 
 .feature,
 div.left {
-	background: rgb(27, 46, 45,.75);
+	background: rgb(26, 36, 45,.75);
 	border: none;
 	border-radius: 0px !important
 }
@@ -507,7 +507,7 @@ div.left {
 /* Block of color behind "Territory Description, Player Name, Avatar URL" etc. */
 
 .table .left {
-	background: rgb(27, 46, 45,.7);
+	background: rgb(26, 36, 45,.7);
         border-radius: 0px
 }
 
@@ -516,7 +516,7 @@ div.left {
 input,
 select,
 textarea {
-	background: rgb(27, 46, 45,.5) !important;
+	background: rgb(26, 36, 45,.5) !important;
 	border: none !important;
 	border-radius: 0px !important;
 	color: #a6c8e3 !important;
@@ -662,7 +662,7 @@ justify-content: space-between;
 
 .BoxDuoLeft {
 	float: left;
-	background: rgb(27, 46, 45,.7);
+	background: rgb(26, 36, 45,.7);
 	color: #a6c8e3;
 	padding: 15px;
 	border: none;
@@ -680,7 +680,7 @@ justify-content: space-between;
 
 .BoxDuoRight {
 	float: left;
-	background: rgb(27, 46, 45,.7);
+	background: rgb(26, 36, 45,.7);
 	color: #a6c8e3;
 	padding: 15px;
 	border: none;
@@ -706,7 +706,7 @@ justify-content: space-between;
 
 .BoxDuoLeftUneven {
 	float: left;
-	background: rgb(27, 46, 45,.7);
+	background: rgb(26, 36, 45,.7);
 	color: #a6c8e3;
 	padding: 15px;
 	border: none;
@@ -724,7 +724,7 @@ justify-content: space-between;
 
 .BoxDuoRightUneven {
 	float: left;
-	background: rgb(27, 46, 45,.7);
+	background: rgb(26, 36, 45,.7);
 	color: #a6c8e3;
 	padding: 15px;
 	border: none;
@@ -741,7 +741,7 @@ justify-content: space-between;
 }
 
 .BoxCover {
-	background: rgb(27, 46, 45,.7);
+	background: rgb(26, 36, 45,.7);
 	color: #a6c8e3;
 	padding-bottom: 20px;
 	border: none;
@@ -765,7 +765,7 @@ margin-bottom: 35px;
 }
 
 .breadcrumb:after { 
-content:'CSS by grassman (#243884) ★';
+content:'•.✧‿︵˖𖤓˖︵‿✧.•';
 right: 110px;
 position: absolute;
 color: #1d2d3b;
